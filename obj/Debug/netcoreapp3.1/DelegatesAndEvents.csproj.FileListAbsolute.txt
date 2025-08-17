@@ -1,0 +1,13 @@
+D:\Interview Preparation\Shivprasad Koirala-QuestPond\C# Interview Questions wih Answers\Lesson-2 EventsDelegates\ConsoleApp53\ConsoleApp53\bin\Debug\netcoreapp3.1\DelegatesAndEvents.exe
+D:\Interview Preparation\Shivprasad Koirala-QuestPond\C# Interview Questions wih Answers\Lesson-2 EventsDelegates\ConsoleApp53\ConsoleApp53\bin\Debug\netcoreapp3.1\DelegatesAndEvents.deps.json
+D:\Interview Preparation\Shivprasad Koirala-QuestPond\C# Interview Questions wih Answers\Lesson-2 EventsDelegates\ConsoleApp53\ConsoleApp53\bin\Debug\netcoreapp3.1\DelegatesAndEvents.runtimeconfig.json
+D:\Interview Preparation\Shivprasad Koirala-QuestPond\C# Interview Questions wih Answers\Lesson-2 EventsDelegates\ConsoleApp53\ConsoleApp53\bin\Debug\netcoreapp3.1\DelegatesAndEvents.runtimeconfig.dev.json
+D:\Interview Preparation\Shivprasad Koirala-QuestPond\C# Interview Questions wih Answers\Lesson-2 EventsDelegates\ConsoleApp53\ConsoleApp53\bin\Debug\netcoreapp3.1\DelegatesAndEvents.dll
+D:\Interview Preparation\Shivprasad Koirala-QuestPond\C# Interview Questions wih Answers\Lesson-2 EventsDelegates\ConsoleApp53\ConsoleApp53\bin\Debug\netcoreapp3.1\DelegatesAndEvents.pdb
+D:\Interview Preparation\Shivprasad Koirala-QuestPond\C# Interview Questions wih Answers\Lesson-2 EventsDelegates\ConsoleApp53\ConsoleApp53\obj\Debug\netcoreapp3.1\DelegatesAndEvents.GeneratedMSBuildEditorConfig.editorconfig
+D:\Interview Preparation\Shivprasad Koirala-QuestPond\C# Interview Questions wih Answers\Lesson-2 EventsDelegates\ConsoleApp53\ConsoleApp53\obj\Debug\netcoreapp3.1\DelegatesAndEvents.AssemblyInfoInputs.cache
+D:\Interview Preparation\Shivprasad Koirala-QuestPond\C# Interview Questions wih Answers\Lesson-2 EventsDelegates\ConsoleApp53\ConsoleApp53\obj\Debug\netcoreapp3.1\DelegatesAndEvents.AssemblyInfo.cs
+D:\Interview Preparation\Shivprasad Koirala-QuestPond\C# Interview Questions wih Answers\Lesson-2 EventsDelegates\ConsoleApp53\ConsoleApp53\obj\Debug\netcoreapp3.1\DelegatesAndEvents.csproj.CoreCompileInputs.cache
+D:\Interview Preparation\Shivprasad Koirala-QuestPond\C# Interview Questions wih Answers\Lesson-2 EventsDelegates\ConsoleApp53\ConsoleApp53\obj\Debug\netcoreapp3.1\DelegatesAndEvents.dll
+D:\Interview Preparation\Shivprasad Koirala-QuestPond\C# Interview Questions wih Answers\Lesson-2 EventsDelegates\ConsoleApp53\ConsoleApp53\obj\Debug\netcoreapp3.1\DelegatesAndEvents.pdb
+D:\Interview Preparation\Shivprasad Koirala-QuestPond\C# Interview Questions wih Answers\Lesson-2 EventsDelegates\ConsoleApp53\ConsoleApp53\obj\Debug\netcoreapp3.1\DelegatesAndEvents.genruntimeconfig.cache
